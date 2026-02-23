@@ -27,12 +27,14 @@ export function Model(props: JSX.IntrinsicElements["group"]) {
   const { nodes, materials } = useGLTF(
     "/checkered_tile_floor-transformed.glb",
   ) as GLTFResult;
+  materials.floor_texture.roughness = 0;
   return (
     <group
       {...props}
       dispose={null}
       rotation={[Math.PI / 2, 0, 0]}
-      position={[0, 0, -200]}
+      position={[0, 0, -20]}
+      scale={0.1}
     >
       <mesh
         geometry={nodes.Object_2.geometry}

@@ -16,7 +16,7 @@ export const PostProcessing = () => {
       const vel = passes.scenePass.getTextureNode("velocity");
 
       // Use blurAmount from uniforms (or from outer scope via closure)
-      const bloomPass = bloom(beauty, 0.25, 0, 0);
+      const bloomPass = bloom(beauty, 0.15, 0, 0);
       const blurNode = 1;
       const mBlur = beauty.add(bloomPass);
 

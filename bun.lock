@@ -1,12 +1,14 @@
 {
   "lockfileVersion": 1,
+  "configVersion": 0,
   "workspaces": {
     "": {
       "name": "r3f-webgpu",
       "dependencies": {
         "@react-three/drei": "^11.0.0-alpha.4",
         "@react-three/fiber": "10.0.0-alpha.2",
-        "r3f-vfx": "^0.0.1",
+        "makio-meshline": "^1.2.0",
+        "r3f-vfx": "^0.5.0",
         "react": "^19.2.0",
         "react-dom": "^19.2.0",
         "three": "^0.182.0",
@@ -326,6 +328,8 @@
 
     "convert-source-map": ["convert-source-map@2.0.0", "", {}, "sha512-Kvp459HrV2FEJ1CAsi1Ku+MY3kasH19TFykTz2xWmMeq6bk2NU3XXvfJ+Q61m0xktWwt+1HSYf3JZsTms3aRJg=="],
 
+    "core-vfx": ["core-vfx@0.4.0", "", { "dependencies": { "zustand": "5.0.10" }, "peerDependencies": { "makio-meshline": ">=1.0.0", "three": ">=0.182.0" }, "optionalPeers": ["makio-meshline"] }, "sha512-Qo47nTm7YghDTuA+/WeDRkLi6txCULtKbByw7vcM+pW9USfxSzgXkFYhXUdm45AiTROAxMUM9AdEyLssEgEkrQ=="],
+
     "cross-env": ["cross-env@7.0.3", "", { "dependencies": { "cross-spawn": "^7.0.1" }, "bin": { "cross-env": "src/bin/cross-env.js", "cross-env-shell": "src/bin/cross-env-shell.js" } }, "sha512-+/HKd6EgcQCJGh2PSjZuUitQBQynKor4wrFbRg4DtAgS1aWO+gU52xpH7M9ScGgXSYmAVS9bIJ8EzuaGw0oNAw=="],
 
     "cross-spawn": ["cross-spawn@7.0.6", "", { "dependencies": { "path-key": "^3.1.0", "shebang-command": "^2.0.0", "which": "^2.0.1" } }, "sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA=="],
@@ -333,6 +337,8 @@
     "csstype": ["csstype@3.2.3", "", {}, "sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ=="],
 
     "debug": ["debug@4.4.3", "", { "dependencies": { "ms": "^2.1.3" } }, "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA=="],
+
+    "debug-vfx": ["debug-vfx@0.4.0", "", { "dependencies": { "core-vfx": "0.4.0" }, "peerDependencies": { "three": ">=0.182.0" } }, "sha512-KDekgeiPZ/MVqw1a/cmhHRUft3i/fZYPM2/y8VHNgDZv9T6QMdZ3qazm2oq6S0J+2VAT5/wGGCb+YsjCsKG+mw=="],
 
     "deep-is": ["deep-is@0.1.4", "", {}, "sha512-oIPzksmTg4/MriiaYGO+okXDT7ztn/w3Eptv/+gSIdMdKsJo0u4CfYNFJPy+4SKMuCqGw2wxnA+URMg3t8a/bQ=="],
 
@@ -452,6 +458,8 @@
 
     "maath": ["maath@0.10.8", "", { "peerDependencies": { "@types/three": ">=0.134.0", "three": ">=0.134.0" } }, "sha512-tRvbDF0Pgqz+9XUa4jjfgAQ8/aPKmQdWXilFu2tMy4GWj4NOsx99HlULO4IeREfbO3a0sA145DZYyvXPkybm0g=="],
 
+    "makio-meshline": ["makio-meshline@1.2.0", "", { "peerDependencies": { "three": ">=0.180.0" } }, "sha512-pAG00Xseos1JC2Il7IFjsqMjqDNWzrHimXJPl4iftqiKUF7E/Davzmyxa1j5QNjt6wkUPijuurxU07lQERPXSA=="],
+
     "meshoptimizer": ["meshoptimizer@0.22.0", "", {}, "sha512-IebiK79sqIy+E4EgOr+CAw+Ke8hAspXKzBd0JdgEmPHiAwmvEj2S4h1rfvo+o/BnfEYd/jAOg5IeeIjzlzSnDg=="],
 
     "minimatch": ["minimatch@3.1.2", "", { "dependencies": { "brace-expansion": "^1.1.7" } }, "sha512-J7p63hRiAjw1NDEww1W7i37+ByIrOWO5XQQAzZ3VOcL0PNybwpfmV/N05zFAzwQ9USyEcX6t3UO+K5aqBQOIHw=="],
@@ -490,7 +498,7 @@
 
     "punycode": ["punycode@2.3.1", "", {}, "sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg=="],
 
-    "r3f-vfx": ["r3f-vfx@0.0.1", "", { "dependencies": { "zustand": "5.0.10" }, "peerDependencies": { "@react-three/fiber": ">=9.0.0 || >=10.0.0", "react": ">=19.0.0", "react-dom": ">=19.0.0", "three": ">=0.182.0" } }, "sha512-9IDQvoYuVVU3MgNHP1pHEsSlMVwFGAJBqEzFPc9yVWzd+Uxm3zgqx2qToqdrjz7Ip4w6AOGxhY3rc0qnUFy+JQ=="],
+    "r3f-vfx": ["r3f-vfx@0.5.0", "", { "dependencies": { "core-vfx": "0.4.0", "debug-vfx": "0.4.0", "zustand": "5.0.10" }, "peerDependencies": { "@react-three/fiber": ">=9.0.0 || >=10.0.0", "makio-meshline": ">=1.0.0", "react": ">=19.0.0", "react-dom": ">=19.0.0", "three": ">=0.182.0" }, "optionalPeers": ["makio-meshline"] }, "sha512-1h1U+RYAA/dxp/RPuXYugTc3DhfbfYI09CmKSmL+An7SyZVJgrWowoA3ncZ7w0N4w9jNvbgUlhIZEqr91SU7cA=="],
 
     "react": ["react@19.2.3", "", {}, "sha512-Ku/hhYbVjOQnXDZFv2+RibmLFGwFdeeKHFcOTlrt7xplBnya5OGn/hIRDsqDiSUcfORsDC7MPxwork8jBwsIWA=="],
 
